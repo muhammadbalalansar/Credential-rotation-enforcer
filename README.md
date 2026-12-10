@@ -11,7 +11,7 @@ README.md
 ╚██████╗██║  ██║███████╗
  ╚═════╝╚═╝  ╚═╝╚══════╝
 ```
-
+          
 **By Muhammad Balal Ansar (Cyber Security Expert)**
 
 > Credential rotation enforcer written in Crystal. Tracks credentials, evaluates compile-time-checked policies, and executes the four-step rotation contract against AWS Secrets Manager, HashiCorp Vault, GitHub fine-grained PATs, and local `.env` filestemplate binary, live TUI, bidirectional Telegram bot, tamper-evident audit log,signed compliance evidence export.
