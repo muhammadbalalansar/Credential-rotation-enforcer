@@ -61,7 +61,7 @@ just demo-full-down     # tear down the stack
 ### Daemon usage:   
 
 `cre run` and `cre watch` require two 32-byte secrets — the seed key for the audit-log HMAC ratchet and the KEK that wraps per-row data keys. Generate fresh values once and store them somewhere durable (KMS, password manager, sealed env file):
-
+    
 ```bash
 export CRE_HMAC_KEY_HEX=$(openssl rand -hex 32)
 export CRE_KEK_HEX=$(openssl rand -hex 32)
