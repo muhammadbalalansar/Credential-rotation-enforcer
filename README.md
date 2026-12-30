@@ -43,7 +43,7 @@ shards install && shards build cre --release
 ```bash
 curl -fsSL https://raw.githubusercontent.com/CarterPerez-dev/Cybersecurity-Projects/main/PROJECTS/intermediate/credential-rotation-enforcer/scripts/install.sh | bash
 ```
-
+   
 > [!TIP] . 
 > This project uses [`just`](https://github.com/casey/just) as a command runner. Type `just` to see all available recipes.
 >
